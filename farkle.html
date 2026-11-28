@@ -39,7 +39,7 @@ body.sans-cadre .nav:focus { outline: none; }
 .centre { align-items: center; justify-content: center; padding: 16px; }
 .engrenage { margin-right: auto; }
 .haut { display: flex; justify-content: flex-end; align-items: flex-start; gap: 12px; padding: 8px 4px; }
-.scores { font-size: 15px; text-align: right; line-height: 1.5; min-width: 0; display: flex; flex-direction: column; align-items: flex-end; gap: 2px; }
+.scores { font-size: 18px; text-align: right; line-height: 1.5; min-width: 0; display: flex; flex-direction: column; align-items: flex-end; gap: 2px; }
 .ligne-score { padding: 1px 6px; border-radius: 6px; }
 .engrenage { background: none; border: 0; padding: 4px; width: 56px; height: 56px; border-radius: 10px; flex: none; }
 .engrenage svg { width: 100%; height: 100%; display: block; }
@@ -803,7 +803,7 @@ body.des-blancs .de.kept svg circle, body.des-blancs .de.joker svg circle { fill
   }
   function mesurer() {
     const W = zone.clientWidth, H = zone.clientHeight;
-    sz = Math.max(12, Math.min(W * 0.88 / 6 * 0.9, 90));
+    sz = Math.max(12, Math.min(W * 0.88 / 6 * 0.9, 90) * 0.88);
     zone.style.setProperty('--sz', sz + 'px');
   }
   function pointDansPiste(W, H) {
